@@ -74,7 +74,7 @@ export default defineEventHandler(async (event) => {
       ];
     }
 
-    filters.rawHomeStatusCd = { $nin: ["NotForSale", "ForRent", "RecentlySold"] }
+    filters.rawHomeStatusCd = { $nin: ["NotForSale", "ForRent", "RecentlySold", "Not Found"] }
 
     // Connect to MongoDB
     const { db } = await connectToDatabase()
